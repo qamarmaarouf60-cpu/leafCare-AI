@@ -1,0 +1,31 @@
+{
+    "model_file": "mobilenetv2_finetuned.keras",
+    "class_names_file": "class_names.json",
+    "architecture": "MobileNetV2",
+    "gradcam_version": "V2",
+    "target_layer": "Conv_1",
+    "heatmap_resolution": [
+        7,
+        7
+    ],
+    "input_size": [
+        224,
+        224,
+        3
+    ],
+    "preprocessing": {
+        "library": "TensorFlow",
+        "resize_method": "bilinear",
+        "pixel_range": [
+            0,
+            255
+        ],
+        "normalization_inside_model": true
+    },
+    "gradient_target": "logits",
+    "colormap": "jet",
+    "overlay_alpha": 0.4,
+    "number_of_classes": 10,
+    "test_accuracy": 0.935,
+    "external_test_images": 5
+}

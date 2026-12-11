@@ -1,0 +1,7 @@
+actual_class,predicted_class,confidence,consistent,heatmap_shape,heatmap_max
+Leaf Mold,Septoria leaf spot,42.41748809814453,True,"(7, 7)",1.0
+Yellow Leaf Curl Virus,Spider mites,67.71685028076172,True,"(7, 7)",1.0
+Early blight,Septoria leaf spot,87.46660614013672,True,"(7, 7)",1.0
+Septoria leaf spot,Target Spot,63.697113037109375,True,"(7, 7)",1.0
+Mosaic virus,Target Spot,57.652069091796875,True,"(7, 7)",1.0
+Yellow Leaf Curl Virus,Target Spot,46.05644226074219,True,"(7, 7)",1.0

@@ -26,3 +26,5 @@ ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png"}
 
 # Base de connaissances
 DISEASES_PATH = DATA_DIR / "diseases.json"
+
+MAX_IMAGE_PIXELS = 20_000_000

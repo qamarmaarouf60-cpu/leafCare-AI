@@ -1,0 +1,14 @@
+{
+    "model_name": "LeafCare_MobileNetV2",
+    "method": "Transfer Learning + Fine-tuning",
+    "total_parameters": 2588490,
+    "trainable_parameters": 1993866,
+    "epochs_completed": 15,
+    "best_epoch": 15,
+    "best_train_accuracy": 0.964276134967804,
+    "best_val_accuracy": 0.9470833539962769,
+    "saved_model_val_accuracy": 0.9441666603088379,
+    "best_val_loss": 0.17519833147525787,
+    "fine_tuning_time_minutes": 7.886468092600505,
+    "total_training_time_minutes": 12.71822851896286
+}

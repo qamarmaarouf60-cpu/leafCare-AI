@@ -1,0 +1,36 @@
+actual_class,predicted_class,number_of_errors,error_rate
+Spider mites,Target Spot,30,11.95
+Early blight,Late blight,19,12.67
+Septoria leaf spot,Target Spot,12,4.51
+Early blight,Target Spot,10,6.67
+Yellow Leaf Curl Virus,Bacterial spot,8,1.66
+Spider mites,Healthy,8,3.19
+Yellow Leaf Curl Virus,Spider mites,6,1.25
+Early blight,Leaf Mold,5,3.33
+Septoria leaf spot,Bacterial spot,4,1.5
+Septoria leaf spot,Early blight,4,1.5
+Bacterial spot,Late blight,3,0.94
+Septoria leaf spot,Leaf Mold,3,1.13
+Bacterial spot,Septoria leaf spot,3,0.94
+Mosaic virus,Target Spot,3,5.36
+Target Spot,Healthy,3,1.42
+Early blight,Septoria leaf spot,3,2.0
+Late blight,Target Spot,3,1.05
+Early blight,Bacterial spot,3,2.0
+Healthy,Target Spot,2,0.84
+Yellow Leaf Curl Virus,Leaf Mold,2,0.42
+Yellow Leaf Curl Virus,Target Spot,2,0.42
+Septoria leaf spot,Yellow Leaf Curl Virus,2,0.75
+Leaf Mold,Spider mites,2,1.4
+Late blight,Leaf Mold,2,0.7
+Late blight,Early blight,2,0.7
+Leaf Mold,Septoria leaf spot,2,1.4
+Spider mites,Leaf Mold,2,0.8
+Bacterial spot,Target Spot,1,0.31
+Septoria leaf spot,Late blight,1,0.38
+Early blight,Healthy,1,0.67
+Late blight,Healthy,1,0.35
+Target Spot,Septoria leaf spot,1,0.47
+Target Spot,Late blight,1,0.47
+Yellow Leaf Curl Virus,Late blight,1,0.21
+Mosaic virus,Leaf Mold,1,1.79

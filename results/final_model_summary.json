@@ -1,0 +1,35 @@
+{
+    "project": "LeafCare AI",
+    "model": "mobilenetv2_finetuned",
+    "architecture": "MobileNetV2",
+    "training_method": "Transfer Learning and Fine-tuning",
+    "dataset": "PlantVillage",
+    "plant": "Tomato",
+    "number_of_classes": 10,
+    "training_images": 11197,
+    "validation_images": 2400,
+    "test_images": 2400,
+    "input_size": [
+        224,
+        224,
+        3
+    ],
+    "test_metrics": {
+        "accuracy": 0.935,
+        "precision_macro": 0.9358376290625328,
+        "recall_macro": 0.9248544324146675,
+        "f1_macro": 0.926657908808091,
+        "f1_weighted": 0.9348605071255068,
+        "correct_predictions": 2244,
+        "incorrect_predictions": 156
+    },
+    "inference": {
+        "mean_inference_ms": 189.96651462999355,
+        "model_size_mib": 25.675691604614258,
+        "device": "GPU"
+    },
+    "best_class": "Yellow Leaf Curl Virus",
+    "most_difficult_class": "Early blight",
+    "model_file": "mobilenetv2_finetuned.keras",
+    "class_names_file": "class_names.json"
+}

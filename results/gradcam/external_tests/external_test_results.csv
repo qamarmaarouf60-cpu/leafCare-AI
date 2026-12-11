@@ -1,0 +1,6 @@
+image,predicted_class,confidence
+Tache septorienne.jpeg,Tomato_Septoria_leaf_spot,0.9772511720657349
+Virus de l'enroulement jaune (1).jpeg,Tomato_Late_blight,0.9983053207397461
+mildiou (1).jpg,Tomato_Late_blight,0.9898115992546082
+alternariose (1).jpeg,Tomato_Early_blight,0.9999822378158569
+saine (1).jpg,Tomato_Late_blight,0.8000195026397705

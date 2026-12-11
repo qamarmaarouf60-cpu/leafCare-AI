@@ -1,0 +1,19 @@
+image_index,actual_class,predicted_class,layer,resolution,heatmap_max,heatmap_mean
+1553,Leaf Mold,Septoria leaf spot,Conv_1,"(7, 7)",1.0,0.3418548107147217
+1553,Leaf Mold,Septoria leaf spot,block_13_expand,"(14, 14)",1.0,0.1418992131948471
+1553,Leaf Mold,Septoria leaf spot,block_12_expand,"(14, 14)",1.0,0.016383986920118332
+1766,Yellow Leaf Curl Virus,Spider mites,Conv_1,"(7, 7)",1.0,0.4821828007698059
+1766,Yellow Leaf Curl Virus,Spider mites,block_13_expand,"(14, 14)",1.0,0.20382295548915863
+1766,Yellow Leaf Curl Virus,Spider mites,block_12_expand,"(14, 14)",1.0,0.2992982268333435
+2381,Early blight,Septoria leaf spot,Conv_1,"(7, 7)",1.0,0.3180961012840271
+2381,Early blight,Septoria leaf spot,block_13_expand,"(14, 14)",1.0,0.2974024713039398
+2381,Early blight,Septoria leaf spot,block_12_expand,"(14, 14)",1.0,0.047190479934215546
+2082,Septoria leaf spot,Target Spot,Conv_1,"(7, 7)",1.0,0.45474931597709656
+2082,Septoria leaf spot,Target Spot,block_13_expand,"(14, 14)",1.0,0.271039217710495
+2082,Septoria leaf spot,Target Spot,block_12_expand,"(14, 14)",1.0,0.24940107762813568
+970,Mosaic virus,Target Spot,Conv_1,"(7, 7)",1.0,0.4180258810520172
+970,Mosaic virus,Target Spot,block_13_expand,"(14, 14)",1.0,0.2086566984653473
+970,Mosaic virus,Target Spot,block_12_expand,"(14, 14)",1.0,0.19437488913536072
+215,Yellow Leaf Curl Virus,Target Spot,Conv_1,"(7, 7)",1.0,0.4645536243915558
+215,Yellow Leaf Curl Virus,Target Spot,block_13_expand,"(14, 14)",1.0,0.27338701486587524
+215,Yellow Leaf Curl Virus,Target Spot,block_12_expand,"(14, 14)",1.0,0.184356689453125
