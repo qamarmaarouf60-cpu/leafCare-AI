@@ -1,0 +1,7 @@
+image_path,actual_class,predicted_class,confidence,correct
+/kaggle/input/plantdisease/PlantVillage/Tomato_Leaf_Mold/d6ef8382-fbf0-47f3-aea4-53cf32b04ab1___Crnl_L.Mold 6510.JPG,Leaf Mold,Septoria leaf spot,45.92499923706055,False
+/kaggle/input/plantdisease/PlantVillage/Tomato__Tomato_YellowLeaf__Curl_Virus/592a2e52-21b6-4245-ad65-15f263a24063___YLCV_NREC 2539.JPG,Yellow Leaf Curl Virus,Spider mites,59.186710357666016,False
+/kaggle/input/plantdisease/PlantVillage/Tomato_Early_blight/64d0749a-a83f-41da-a321-b03d61167454___RS_Erly.B 7846.JPG,Early blight,Septoria leaf spot,84.1116943359375,False
+/kaggle/input/plantdisease/PlantVillage/Tomato_Septoria_leaf_spot/c06b8139-8834-4755-b335-d1041d082aae___JR_Sept.L.S 2536.JPG,Septoria leaf spot,Septoria leaf spot,55.700557708740234,True
+/kaggle/input/plantdisease/PlantVillage/Tomato__Tomato_mosaic_virus/54355f0e-7332-4990-b96e-fbff2637f5b7___PSU_CG 2245.JPG,Mosaic virus,Mosaic virus,64.79772186279297,True
+/kaggle/input/plantdisease/PlantVillage/Tomato__Tomato_YellowLeaf__Curl_Virus/500bf9f0-e90a-4dd6-bfac-b4a70e4cd558___YLCV_NREC 1987.JPG,Yellow Leaf Curl Virus,Spider mites,37.9926872253418,False

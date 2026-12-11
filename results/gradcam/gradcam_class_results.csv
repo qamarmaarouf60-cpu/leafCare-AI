@@ -1,0 +1,11 @@
+actual_class,predicted_class,confidence,correct,heatmap_max
+Bacterial spot,Bacterial spot,99.84927368164062,True,1.0
+Early blight,Early blight,98.32073211669922,True,1.0
+Late blight,Late blight,99.94055938720703,True,1.0
+Leaf Mold,Leaf Mold,99.9869384765625,True,1.0
+Septoria leaf spot,Septoria leaf spot,99.99945068359375,True,1.0
+Spider mites,Spider mites,98.26516723632812,True,1.0
+Target Spot,Target Spot,80.64336395263672,True,1.0
+Yellow Leaf Curl Virus,Yellow Leaf Curl Virus,99.99915313720703,True,1.0
+Mosaic virus,Mosaic virus,99.99555206298828,True,1.0
+Healthy,Healthy,100.0,True,1.0

@@ -1,0 +1,32 @@
+[
+    {
+        "model":"cnn",
+        "accuracy":0.8925,
+        "precision_macro":0.8921766251,
+        "recall_macro":0.8755276398,
+        "f1_macro":0.8788701391,
+        "f1_weighted":0.8930992146,
+        "correct_predictions":2142,
+        "incorrect_predictions":258
+    },
+    {
+        "model":"mobilenetv2_transfer",
+        "accuracy":0.88875,
+        "precision_macro":0.8820913163,
+        "recall_macro":0.8808140153,
+        "f1_macro":0.8766071165,
+        "f1_weighted":0.88809329,
+        "correct_predictions":2133,
+        "incorrect_predictions":267
+    },
+    {
+        "model":"mobilenetv2_finetuned",
+        "accuracy":0.935,
+        "precision_macro":0.9358376291,
+        "recall_macro":0.9248544324,
+        "f1_macro":0.9266579088,
+        "f1_weighted":0.9348605071,
+        "correct_predictions":2244,
+        "incorrect_predictions":156
+    }
+]

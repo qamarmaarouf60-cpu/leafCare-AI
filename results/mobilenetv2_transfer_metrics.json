@@ -1,0 +1,11 @@
+{
+    "model_name": "LeafCare_MobileNetV2",
+    "method": "Transfer Learning",
+    "total_parameters": 2588490,
+    "epochs_completed": 10,
+    "best_epoch": 10,
+    "best_train_accuracy": 0.9080110788345337,
+    "best_val_accuracy": 0.8954166769981384,
+    "best_val_loss": 0.3251209557056427,
+    "training_time_minutes": 4.831760426362355
+}

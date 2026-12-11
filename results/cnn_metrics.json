@@ -1,0 +1,11 @@
+{
+    "model_name": "LeafCare_CNN",
+    "architecture": "Custom CNN",
+    "total_parameters": 458218,
+    "epochs_completed": 20,
+    "best_epoch": 16,
+    "best_train_accuracy": 0.9586496353149414,
+    "best_val_accuracy": 0.8958333134651184,
+    "best_val_loss": 0.3330712616443634,
+    "training_time_minutes": 17.871049932638805
+}

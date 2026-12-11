@@ -1,0 +1,272 @@
+
+{
+    "Tomato_Bacterial_spot": {
+        "id": 0,
+        "name_fr": "Tache bactérienne",
+        "name_en": "Bacterial Spot",
+        "category": "Bactérienne",
+        "pathogen": "Xanthomonas spp.",
+        "description": "Maladie bactérienne affectant les feuilles, les tiges et parfois les fruits de tomate.",
+        "symptoms": [
+            "Petites taches sombres sur les feuilles",
+            "Présence possible de halos jaunes",
+            "Dessèchement des feuilles fortement atteintes",
+            "Taches sur les fruits"
+        ],
+        "recommendations": [
+            "Retirer les feuilles fortement atteintes",
+            "Éviter de manipuler les plantes lorsqu'elles sont humides",
+            "Désinfecter les outils de jardinage",
+            "Consulter un spécialiste en cas de propagation"
+        ],
+        "prevention": [
+            "Utiliser des semences saines",
+            "Éviter l'arrosage par aspersion",
+            "Pratiquer la rotation des cultures",
+            "Maintenir une bonne aération"
+        ],
+        "is_healthy": false
+    },
+    "Tomato_Early_blight": {
+        "id": 1,
+        "name_fr": "Alternariose",
+        "name_en": "Early Blight",
+        "category": "Fongique",
+        "pathogen": "Alternaria spp.",
+        "description": "Maladie fongique touchant généralement les feuilles âgées avant de progresser vers les autres parties de la plante.",
+        "symptoms": [
+            "Taches brunes avec anneaux concentriques",
+            "Jaunissement autour des lésions",
+            "Dessèchement progressif des feuilles",
+            "Chute prématurée du feuillage"
+        ],
+        "recommendations": [
+            "Retirer les feuilles fortement infectées",
+            "Limiter l'humidité sur le feuillage",
+            "Améliorer la circulation de l'air",
+            "Consulter un spécialiste si la maladie progresse"
+        ],
+        "prevention": [
+            "Pratiquer la rotation des cultures",
+            "Utiliser du paillage",
+            "Arroser au pied des plantes",
+            "Éliminer les résidus végétaux infectés"
+        ],
+        "is_healthy": false
+    },
+    "Tomato_Late_blight": {
+        "id": 2,
+        "name_fr": "Mildiou",
+        "name_en": "Late Blight",
+        "category": "Oomycète",
+        "pathogen": "Phytophthora infestans",
+        "description": "Maladie pouvant se propager rapidement dans des conditions fraîches et humides et provoquer des dégâts importants.",
+        "symptoms": [
+            "Taches irrégulières brunâtres",
+            "Lésions d'apparence humide",
+            "Duvet blanchâtre sous les feuilles en conditions humides",
+            "Noircissement et dessèchement du feuillage"
+        ],
+        "recommendations": [
+            "Isoler les plantes suspectes lorsque cela est possible",
+            "Éviter de mouiller le feuillage",
+            "Retirer les parties atteintes selon les recommandations locales",
+            "Consulter rapidement un spécialiste agricole"
+        ],
+        "prevention": [
+            "Assurer un espacement suffisant",
+            "Surveiller les périodes humides",
+            "Utiliser des variétés résistantes",
+            "Inspecter régulièrement les plantations"
+        ],
+        "is_healthy": false
+    },
+    "Tomato_Leaf_Mold": {
+        "id": 3,
+        "name_fr": "Cladosporiose",
+        "name_en": "Leaf Mold",
+        "category": "Fongique",
+        "pathogen": "Passalora fulva",
+        "description": "Maladie fongique favorisée par une humidité élevée, particulièrement dans les cultures sous serre.",
+        "symptoms": [
+            "Taches jaunes sur la face supérieure",
+            "Duvet olivâtre sous les feuilles",
+            "Brunissement progressif",
+            "Dessèchement des feuilles"
+        ],
+        "recommendations": [
+            "Améliorer la ventilation",
+            "Réduire l'humidité excessive",
+            "Retirer les feuilles fortement atteintes",
+            "Éviter l'arrosage du feuillage"
+        ],
+        "prevention": [
+            "Contrôler l'humidité des serres",
+            "Espacer correctement les plants",
+            "Utiliser des variétés résistantes",
+            "Nettoyer les installations de culture"
+        ],
+        "is_healthy": false
+    },
+    "Tomato_Septoria_leaf_spot": {
+        "id": 4,
+        "name_fr": "Septoriose",
+        "name_en": "Septoria Leaf Spot",
+        "category": "Fongique",
+        "pathogen": "Septoria lycopersici",
+        "description": "Maladie fongique provoquant de nombreuses petites lésions sur les feuilles de tomate.",
+        "symptoms": [
+            "Petites taches circulaires",
+            "Centre grisâtre et bordure sombre",
+            "Présence possible de petits points noirs",
+            "Jaunissement des feuilles inférieures"
+        ],
+        "recommendations": [
+            "Retirer les feuilles fortement infectées",
+            "Éviter les éclaboussures d'eau",
+            "Améliorer l'aération des plantes",
+            "Surveiller la progression des symptômes"
+        ],
+        "prevention": [
+            "Utiliser du paillage",
+            "Pratiquer la rotation des cultures",
+            "Éliminer les résidus infectés",
+            "Arroser directement au niveau du sol"
+        ],
+        "is_healthy": false
+    },
+    "Tomato_Spider_mites_Two_spotted_spider_mite": {
+        "id": 5,
+        "name_fr": "Tétranyque à deux points",
+        "name_en": "Two-spotted Spider Mite",
+        "category": "Ravageur",
+        "pathogen": "Tetranychus urticae",
+        "description": "Infestation par de petits acariens qui se nourrissent du contenu des cellules végétales.",
+        "symptoms": [
+            "Petits points jaunes ou blanchâtres",
+            "Décoloration du feuillage",
+            "Fines toiles sous les feuilles",
+            "Dessèchement en cas d'infestation importante"
+        ],
+        "recommendations": [
+            "Inspecter la face inférieure des feuilles",
+            "Isoler les plantes fortement infestées",
+            "Envisager une lutte biologique adaptée",
+            "Consulter un spécialiste si nécessaire"
+        ],
+        "prevention": [
+            "Inspecter régulièrement les plantes",
+            "Limiter le stress hydrique",
+            "Surveiller les conditions chaudes et sèches",
+            "Préserver les auxiliaires naturels"
+        ],
+        "is_healthy": false
+    },
+    "Tomato__Target_Spot": {
+        "id": 6,
+        "name_fr": "Corynesporiose",
+        "name_en": "Target Spot",
+        "category": "Fongique",
+        "pathogen": "Corynespora cassiicola",
+        "description": "Maladie fongique provoquant des lésions sur les feuilles et parfois sur les tiges et les fruits.",
+        "symptoms": [
+            "Taches brunes circulaires",
+            "Anneaux concentriques possibles",
+            "Fusion progressive des lésions",
+            "Dessèchement du feuillage"
+        ],
+        "recommendations": [
+            "Retirer les parties fortement atteintes",
+            "Réduire l'humidité du feuillage",
+            "Améliorer la ventilation",
+            "Faire confirmer le diagnostic si nécessaire"
+        ],
+        "prevention": [
+            "Espacer correctement les plantes",
+            "Éliminer les résidus infectés",
+            "Éviter l'arrosage par aspersion",
+            "Surveiller régulièrement les cultures"
+        ],
+        "is_healthy": false
+    },
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+        "id": 7,
+        "name_fr": "Virus de l'enroulement jaune des feuilles",
+        "name_en": "Tomato Yellow Leaf Curl Virus",
+        "category": "Virale",
+        "pathogen": "Tomato yellow leaf curl virus",
+        "description": "Maladie virale principalement transmise par les aleurodes, pouvant réduire fortement la croissance et la production.",
+        "symptoms": [
+            "Enroulement des feuilles vers le haut",
+            "Jaunissement des bordures",
+            "Réduction de la taille des feuilles",
+            "Ralentissement de la croissance"
+        ],
+        "recommendations": [
+            "Faire confirmer le diagnostic",
+            "Surveiller et contrôler les aleurodes",
+            "Isoler ou retirer les plants infectés selon les conseils locaux",
+            "Éviter la propagation vers les plantes saines"
+        ],
+        "prevention": [
+            "Utiliser des variétés résistantes",
+            "Installer des filets anti-insectes adaptés",
+            "Surveiller les populations d'aleurodes",
+            "Utiliser des plants sains"
+        ],
+        "is_healthy": false
+    },
+    "Tomato__Tomato_mosaic_virus": {
+        "id": 8,
+        "name_fr": "Virus de la mosaïque de la tomate",
+        "name_en": "Tomato Mosaic Virus",
+        "category": "Virale",
+        "pathogen": "Tomato mosaic virus",
+        "description": "Maladie virale pouvant se transmettre mécaniquement par contact, notamment via les mains et les outils contaminés.",
+        "symptoms": [
+            "Motifs irréguliers verts et jaunes",
+            "Déformation des feuilles",
+            "Croissance réduite",
+            "Décoloration possible des fruits"
+        ],
+        "recommendations": [
+            "Isoler les plantes suspectes",
+            "Désinfecter les outils avec une méthode adaptée",
+            "Éviter le contact entre plantes infectées et saines",
+            "Faire confirmer le diagnostic par un spécialiste"
+        ],
+        "prevention": [
+            "Utiliser des semences certifiées",
+            "Respecter les mesures d'hygiène",
+            "Utiliser des variétés résistantes",
+            "Éviter les outils contaminés"
+        ],
+        "is_healthy": false
+    },
+    "Tomato_healthy": {
+        "id": 9,
+        "name_fr": "Feuille saine",
+        "name_en": "Healthy Leaf",
+        "category": "Saine",
+        "pathogen": null,
+        "description": "Le modèle classe cette image parmi les feuilles de tomate saines. Ce résultat ne garantit pas l'absence de maladie.",
+        "symptoms": [
+            "Coloration verte généralement uniforme",
+            "Absence apparente de lésions importantes",
+            "Absence apparente de déformation caractéristique"
+        ],
+        "recommendations": [
+            "Maintenir les bonnes pratiques de culture",
+            "Continuer la surveillance régulière",
+            "Assurer un arrosage adapté",
+            "Observer l'évolution de la plante"
+        ],
+        "prevention": [
+            "Maintenir une nutrition équilibrée",
+            "Respecter les besoins hydriques",
+            "Assurer une bonne circulation de l'air",
+            "Inspecter régulièrement le feuillage"
+        ],
+        "is_healthy": true
+    }
+}

@@ -1,0 +1,7 @@
+actual_class,reference_prediction,pillow_prediction,tensorflow_prediction,pillow_consistent,tensorflow_consistent,tensorflow_confidence
+Leaf Mold,Septoria leaf spot,Septoria leaf spot,Septoria leaf spot,True,True,42.41748809814453
+Yellow Leaf Curl Virus,Spider mites,Spider mites,Spider mites,True,True,67.71685028076172
+Early blight,Septoria leaf spot,Septoria leaf spot,Septoria leaf spot,True,True,87.46660614013672
+Septoria leaf spot,Target Spot,Septoria leaf spot,Target Spot,False,True,63.697113037109375
+Mosaic virus,Target Spot,Mosaic virus,Target Spot,False,True,57.652069091796875
+Yellow Leaf Curl Virus,Target Spot,Spider mites,Target Spot,False,True,46.05644226074219
