@@ -1,15 +1,30 @@
+# ==========================================
+# LeafCare AI - Git Ignore
+# ==========================================
+
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .venv/
 .venv*/
 venv/
+.pytest_cache/
+.mypy_cache/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
 
 # Dataset
+# Ignore raw images and large dataset files.
 dataset/*
+
+# Keep reproducible dataset splits.
+!dataset/train.csv
+!dataset/validation.csv
+!dataset/test.csv
+!dataset/README.md
 
 # Trained models
 *.keras
@@ -22,18 +37,27 @@ dataset/*
 # Node.js
 node_modules/
 dist/
+.vite/
+coverage/
 
 # Environment variables
 .env
 .env.local
+.env.*.local
+!.env.example
 
 # Database
 *.db
 *.sqlite3
 
+# Local audit artifacts
+audit_final/
+
+# Duplicate notebooks in external tests
+results/gradcam/external_tests/*.ipynb
+
 # Temporary files
 *.log
+*.tmp
 .DS_Store
 Thumbs.db
-
-results/gradcam/external_tests/*.ipynb

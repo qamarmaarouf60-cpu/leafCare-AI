@@ -1,4 +1,5 @@
 
+
 import base64
 import json
 
@@ -13,6 +14,9 @@ from PIL import Image
 
 from app.config import MODELS_DIR
 from app.services.model_service import get_model_service
+
+
+MAX_OVERLAY_SIZE = 1024
 
 
 class GradCAMService:
@@ -130,10 +134,21 @@ class GradCAMService:
 
     def create_overlay(self, original_image, heatmap):
 
-        original_image = original_image.convert("RGB")
+        # Copier l'image pour ne pas modifier l'original.
+        display_image = original_image.copy()
 
+        # Limiter la résolution de la visualisation Grad-CAM.
+        # Les proportions de l'image sont conservées.
+        display_image.thumbnail(
+            (MAX_OVERLAY_SIZE, MAX_OVERLAY_SIZE),
+            Image.Resampling.LANCZOS
+        )
+
+        display_image = display_image.convert("RGB")
+
+        # Conversion NumPy après redimensionnement.
         original_array = (
-            np.asarray(original_image, dtype=np.float32) / 255.0
+            np.asarray(display_image, dtype=np.float32) / 255.0
         )
 
         heatmap_uint8 = np.uint8(
@@ -143,7 +158,7 @@ class GradCAMService:
         heatmap_image = Image.fromarray(heatmap_uint8)
 
         heatmap_image = heatmap_image.resize(
-            original_image.size,
+            display_image.size,
             Image.Resampling.BILINEAR
         )
 
@@ -155,7 +170,7 @@ class GradCAMService:
 
         colored_heatmap = colormap(
             resized_heatmap
-        )[:, :, :3]
+        )[:, :, :3].astype(np.float32)
 
         overlay = (
             (1 - self.alpha) * original_array
