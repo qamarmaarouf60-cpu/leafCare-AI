@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 
 import {
   Brain,
@@ -7,22 +6,9 @@ import {
   Image as ImageIcon,
 } from "lucide-react";
 
+import LocalImage from "../common/LocalImage";
+
 export default function GradCAMViewer({ file, gradcam }) {
-  const [originalUrl, setOriginalUrl] = useState(null);
-
-  useEffect(() => {
-    if (!file) {
-      setOriginalUrl(null);
-      return;
-    }
-
-    const url = URL.createObjectURL(file);
-
-    setOriginalUrl(url);
-
-    return () => URL.revokeObjectURL(url);
-  }, [file]);
-
   if (!gradcam?.overlay) {
     return (
       <div className="rounded-2xl border border-slate-200 bg-white p-6">
@@ -102,13 +88,11 @@ export default function GradCAMViewer({ file, gradcam }) {
 
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-slate-50">
 
-            {originalUrl && (
-              <img
-                src={originalUrl}
-                alt="Feuille de tomate originale"
-                className="h-64 w-full object-contain"
-              />
-            )}
+            <LocalImage
+              file={file}
+              alt="Feuille de tomate originale"
+              className="h-64 w-full object-contain"
+            />
 
           </div>
 

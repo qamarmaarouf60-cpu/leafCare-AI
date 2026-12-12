@@ -1,3 +1,6 @@
+
+import { lazy, Suspense } from "react";
+
 import {
   BrowserRouter,
   Routes,
@@ -5,78 +8,78 @@ import {
 } from "react-router-dom";
 
 import MainLayout from "./layouts/MainLayout";
+import ScrollToTop from "./components/common/ScrollToTop";
+import Loader from "./components/common/Loader";
 
-import Home from "./pages/Home";
-import Diagnostic from "./pages/Diagnostic";
-import Diseases from "./pages/Diseases";
-import DiseaseDetail from "./pages/DiseaseDetail";
-import Performance from "./pages/Performance";
-import About from "./pages/About";
+const Home = lazy(() => import("./pages/Home"));
 
-function TemporaryPage({ title }) {
-  return (
-    <section className="mx-auto max-w-7xl px-6 py-24 text-center">
+const Diagnostic = lazy(() => import("./pages/Diagnostic"));
 
-      <h1 className="text-4xl font-bold text-green-900">
-        {title}
-      </h1>
+const Diseases = lazy(() => import("./pages/Diseases"));
 
-      <p className="mt-5 text-slate-500">
-        Page en cours de développement.
-      </p>
+const DiseaseDetail = lazy(() => import("./pages/DiseaseDetail"));
 
-    </section>
-  );
-}
+const Performance = lazy(() => import("./pages/Performance"));
+
+const About = lazy(() => import("./pages/About"));
+
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 export default function App() {
   return (
     <BrowserRouter>
 
-      <Routes>
+      <ScrollToTop />
 
-        <Route element={<MainLayout />}>
+      <Suspense
+        fallback={
+          <div className="flex min-h-screen items-center justify-center">
+            <Loader message="Chargement de la page..." />
+          </div>
+        }
+      >
 
-          <Route
-            index
-            element={<Home />}
-          />
+        <Routes>
 
-          <Route
-            path="diagnostic"
-            element={<Diagnostic />}
-          />
+          <Route element={<MainLayout />}>
 
-          <Route
-            path="maladies"
-            element={<Diseases />}
-          />
+            <Route index element={<Home />} />
 
-          <Route
-            path="maladies/:className"
-            element={<DiseaseDetail />}
-          />
+            <Route
+              path="diagnostic"
+              element={<Diagnostic />}
+            />
 
-          <Route
-            path="performances"
-            element={<Performance />}
-          />
+            <Route
+              path="maladies"
+              element={<Diseases />}
+            />
 
-          <Route
-            path="a-propos"
-            element={<About />}
-          />
+            <Route
+              path="maladies/:className"
+              element={<DiseaseDetail />}
+            />
 
-          <Route
-            path="*"
-            element={
-              <TemporaryPage title="Page introuvable" />
-            }
-          />
+            <Route
+              path="performances"
+              element={<Performance />}
+            />
 
-        </Route>
+            <Route
+              path="a-propos"
+              element={<About />}
+            />
 
-      </Routes>
+            <Route
+              path="*"
+              element={<NotFound />}
+            />
+
+          </Route>
+
+        </Routes>
+
+      </Suspense>
 
     </BrowserRouter>
   );

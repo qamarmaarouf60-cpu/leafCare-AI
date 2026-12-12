@@ -1,4 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+
+import { useRef, useState } from "react";
+
 import {
   UploadCloud,
   Image as ImageIcon,
@@ -6,27 +8,20 @@ import {
   AlertCircle,
 } from "lucide-react";
 
+import LocalImage from "../common/LocalImage";
+
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 const ALLOWED_EXTENSIONS = /\.(jpg|jpeg|png)$/i;
 
-export default function ImageUpload({ file, onFileChange, disabled }) {
+export default function ImageUpload({
+  file,
+  onFileChange,
+  disabled,
+}) {
   const inputRef = useRef(null);
 
   const [dragging, setDragging] = useState(false);
   const [error, setError] = useState("");
-  const [preview, setPreview] = useState(null);
-
-  useEffect(() => {
-    if (!file) {
-      setPreview(null);
-      return;
-    }
-
-    const url = URL.createObjectURL(file);
-    setPreview(url);
-
-    return () => URL.revokeObjectURL(url);
-  }, [file]);
 
   function handleFile(selectedFile) {
     if (!selectedFile || disabled) return;
@@ -59,6 +54,8 @@ export default function ImageUpload({ file, onFileChange, disabled }) {
   }
 
   function removeFile() {
+    if (disabled) return;
+
     onFileChange(null);
     setError("");
 
@@ -122,13 +119,11 @@ export default function ImageUpload({ file, onFileChange, disabled }) {
 
           <div className="relative">
 
-            {preview && (
-              <img
-                src={preview}
-                alt="Feuille sélectionnée"
-                className="h-80 w-full object-contain"
-              />
-            )}
+            <LocalImage
+              file={file}
+              alt="Feuille sélectionnée"
+              className="h-80 w-full object-contain"
+            />
 
             <button
               type="button"
@@ -171,11 +166,15 @@ export default function ImageUpload({ file, onFileChange, disabled }) {
             </button>
 
           </div>
+
         </div>
       )}
 
       {error && (
-        <div role="alert" className="flex items-center gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
+        <div
+          role="alert"
+          className="flex items-center gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700"
+        >
           <AlertCircle size={20} className="shrink-0" />
           {error}
         </div>
