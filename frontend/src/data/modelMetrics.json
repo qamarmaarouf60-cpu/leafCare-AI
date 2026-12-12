@@ -1,3 +1,4 @@
+
 {
   "dataset": {
     "name": "PlantVillage",
@@ -24,9 +25,13 @@
       "weightedF1": 89.31,
       "correctPredictions": 2142,
       "incorrectPredictions": 258,
-      "trainingTimeMinutes": 17.38,
+      "trainingTimeMinutes": 17.871049932638805,
       "modelSizeMiB": 5.34,
-      "parameters": 458218
+      "parameters": 458218,
+      "epochsCompleted": 20,
+      "bestEpoch": 16,
+      "bestValidationAccuracy": 89.58333134651184,
+      "bestValidationLoss": 0.3330712616443634
     },
     {
       "id": "mobilenetv2_transfer",
@@ -39,8 +44,13 @@
       "weightedF1": 88.81,
       "correctPredictions": 2133,
       "incorrectPredictions": 267,
-      "trainingTimeMinutes": 5.391,
-      "modelSizeMiB": 12.98
+      "trainingTimeMinutes": 4.831760426362355,
+      "modelSizeMiB": 12.98,
+      "parameters": 2588490,
+      "epochsCompleted": 10,
+      "bestEpoch": 10,
+      "bestValidationAccuracy": 89.54166769981384,
+      "bestValidationLoss": 0.3251209557056427
     },
     {
       "id": "mobilenetv2_finetuned",
@@ -53,11 +63,20 @@
       "weightedF1": 93.49,
       "correctPredictions": 2244,
       "incorrectPredictions": 156,
-      "trainingTimeMinutes": 12.8359,
-      "modelSizeMiB": 25.68,
+      "trainingTimeMinutes": 12.71822851896286,
+      "transferLearningTimeMinutes": 4.831760426362355,
+      "fineTuningTimeMinutes": 7.886468092600505,
+      "modelSizeMiB": 25.675691604614258,
       "parameters": 2588490,
-      "validationAccuracy": 94.54,
-      "validationLoss": 0.1834
+      "trainableParameters": 1993866,
+      "epochsCompleted": 15,
+      "bestEpoch": 15,
+      "totalEpochsCompleted": 25,
+      "validationAccuracy": 94.41666603088379,
+      "bestValidationAccuracy": 94.70833539962769,
+      "bestValidationLoss": 0.17519833147525787,
+      "meanInferenceMs": 189.96651462999355,
+      "inferenceDevice": "GPU"
     }
   ],
   "classPerformance": [
