@@ -1,0 +1,165 @@
+{
+  "dataset": {
+    "name": "PlantVillage",
+    "plant": "Tomate",
+    "initialImages": 16011,
+    "duplicatesRemoved": 14,
+    "totalImages": 15997,
+    "trainImages": 11197,
+    "validationImages": 2400,
+    "testImages": 2400,
+    "classes": 10,
+    "imageSize": 224
+  },
+  "selectedModel": "mobilenetv2_finetuned",
+  "models": [
+    {
+      "id": "cnn",
+      "name": "CNN personnalisé",
+      "shortName": "CNN",
+      "accuracy": 89.25,
+      "precision": 89.22,
+      "recall": 87.55,
+      "f1Score": 87.89,
+      "weightedF1": 89.31,
+      "correctPredictions": 2142,
+      "incorrectPredictions": 258,
+      "trainingTimeMinutes": 17.38,
+      "modelSizeMiB": 5.34,
+      "parameters": 458218
+    },
+    {
+      "id": "mobilenetv2_transfer",
+      "name": "MobileNetV2 Transfer Learning",
+      "shortName": "Transfer Learning",
+      "accuracy": 88.875,
+      "precision": 88.21,
+      "recall": 88.08,
+      "f1Score": 87.66,
+      "weightedF1": 88.81,
+      "correctPredictions": 2133,
+      "incorrectPredictions": 267,
+      "trainingTimeMinutes": 5.391,
+      "modelSizeMiB": 12.98
+    },
+    {
+      "id": "mobilenetv2_finetuned",
+      "name": "MobileNetV2 Fine-tuned",
+      "shortName": "Fine-tuned",
+      "accuracy": 93.50,
+      "precision": 93.58,
+      "recall": 92.49,
+      "f1Score": 92.67,
+      "weightedF1": 93.49,
+      "correctPredictions": 2244,
+      "incorrectPredictions": 156,
+      "trainingTimeMinutes": 12.8359,
+      "modelSizeMiB": 25.68,
+      "parameters": 2588490,
+      "validationAccuracy": 94.54,
+      "validationLoss": 0.1834
+    }
+  ],
+  "classPerformance": [
+    {
+      "id": 0,
+      "name": "Tache bactérienne",
+      "shortName": "Tache bactérienne",
+      "precision": 95.41,
+      "recall": 97.81,
+      "f1Score": 96.59,
+      "correct": 312,
+      "support": 319
+    },
+    {
+      "id": 1,
+      "name": "Alternariose",
+      "shortName": "Alternariose",
+      "precision": 94.78,
+      "recall": 72.67,
+      "f1Score": 82.26,
+      "correct": 109,
+      "support": 150
+    },
+    {
+      "id": 2,
+      "name": "Mildiou",
+      "shortName": "Mildiou",
+      "precision": 91.72,
+      "recall": 97.19,
+      "f1Score": 94.38,
+      "correct": 277,
+      "support": 285
+    },
+    {
+      "id": 3,
+      "name": "Cladosporiose",
+      "shortName": "Cladosporiose",
+      "precision": 90.26,
+      "recall": 97.20,
+      "f1Score": 93.60,
+      "correct": 139,
+      "support": 143
+    },
+    {
+      "id": 4,
+      "name": "Septoriose",
+      "shortName": "Septoriose",
+      "precision": 96.39,
+      "recall": 90.23,
+      "f1Score": 93.20,
+      "correct": 240,
+      "support": 266
+    },
+    {
+      "id": 5,
+      "name": "Tétranyque à deux points",
+      "shortName": "Tétranyque",
+      "precision": 96.35,
+      "recall": 84.06,
+      "f1Score": 89.79,
+      "correct": 211,
+      "support": 251
+    },
+    {
+      "id": 6,
+      "name": "Corynesporiose",
+      "shortName": "Corynesporiose",
+      "precision": 76.58,
+      "recall": 97.63,
+      "f1Score": 85.83,
+      "correct": 206,
+      "support": 211
+    },
+    {
+      "id": 7,
+      "name": "Virus de l'enroulement jaune",
+      "shortName": "Enroulement jaune",
+      "precision": 99.57,
+      "recall": 96.05,
+      "f1Score": 97.78,
+      "correct": 462,
+      "support": 481
+    },
+    {
+      "id": 8,
+      "name": "Virus de la mosaïque de la tomate",
+      "shortName": "Mosaïque",
+      "precision": 100,
+      "recall": 92.86,
+      "f1Score": 96.30,
+      "correct": 52,
+      "support": 56
+    },
+    {
+      "id": 9,
+      "name": "Feuille saine",
+      "shortName": "Feuille saine",
+      "precision": 94.78,
+      "recall": 99.16,
+      "f1Score": 96.92,
+      "correct": 236,
+      "support": 238
+    }
+  ]
+}
